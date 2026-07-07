@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: token-inquiry-service-config
+data:
+  SPRING_PROFILES_ACTIVE: "default"
+  SPRING_APPLICATION_NAME: "token-inquiry-service"
+  SERVER_PORT: "8081"
+  CARD_SERVICE_BASE_URL: "http://card-service:8080"
